@@ -1,0 +1,107 @@
+{
+  "id": "restaurant",
+  "version": 1,
+  "category": "Restaurant",
+  "subcategories": [
+    {
+      "id": 101,
+      "name": "Drinks",
+      "items": [
+        {
+          "id": 1011,
+          "translations": {
+            "en": "Soft drink",
+            "vi": "Nước ngọt",
+            "my": "အသီးရည်"
+          }
+        },
+        {
+          "id": 1012,
+          "translations": {
+            "en": "Coffee",
+            "vi": "Cà phê",
+            "my": "ကော်ဖီ"
+          }
+        },
+        {
+          "id": 1013,
+          "translations": {
+            "en": "Tea",
+            "vi": "Trà",
+            "my": "လက်ဖက်ရည်"
+          }
+        },
+        {
+          "id": 1014,
+          "translations": {
+            "en": "Water",
+            "vi": "Nước",
+            "my": "ရေ"
+          }
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Food",
+      "items": [
+        {
+          "id": 1025,
+          "translations": {
+            "en": "Rice",
+            "vi": "Cơm",
+            "my": "ထမင်း"
+          }
+        },
+        {
+          "id": 1026,
+          "translations": {
+            "en": "Noodles",
+            "vi": "Mì",
+            "my": "ခေါက်ဆွဲ"
+          }
+        },
+        {
+          "id": 1027,
+          "translations": {
+            "en": "Pho",
+            "vi": "Phở",
+            "my": "ဖိုး"
+          }
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Common Phrases",
+      "items": [
+        {
+          "id": 1038,
+          "translations": {
+            "en": "Menu",
+            "vi": "Thực đơn",
+            "my": "အစားအစာစာရင်း"
+          }
+        },
+        {
+          "id": 1039,
+          "translations": {
+            "en": "Bill",
+            "vi": "Hóa đơn",
+            "my": "ငွေတောင်းခံလွှာ"
+          }
+        },
+        {
+          "id": 10110,
+          "translations": {
+            "en": "Delicious",
+            "vi": "Ngon",
+            "my": "အရသာရှိတယ်"
+          }
+        }
+      ]
+    }
+  ]
+}
+
+

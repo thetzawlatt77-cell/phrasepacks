@@ -1,0 +1,69 @@
+{
+  "id": "greetings",
+  "version": 1,
+  "category": "Greetings",
+  "subcategories": [
+    {
+      "id": 501,
+      "name": "Basic Greetings",
+      "items": [
+        {
+          "id": 5011,
+          "translations": {
+            "en": "Hello",
+            "vi": "Xin chào",
+            "my": "မင်္ဂလာပါ"
+          }
+        },
+        {
+          "id": 5012,
+          "translations": {
+            "en": "Goodbye",
+            "vi": "Tạm biệt",
+            "my": "သွားတော့မယ်"
+          }
+        },
+        {
+          "id": 5013,
+          "translations": {
+            "en": "Thank you",
+            "vi": "Cảm ơn",
+            "my": "ကျေးဇူးတင်ပါတယ်"
+          }
+        }
+      ]
+    },
+    {
+      "id": 502,
+      "name": "Introductions",
+      "items": [
+        {
+          "id": 5024,
+          "translations": {
+            "en": "My name is...",
+            "vi": "Tên tôi là...",
+            "my": "ကျွန်တော့်နာမည်က..."
+          }
+        },
+        {
+          "id": 5025,
+          "translations": {
+            "en": "Nice to meet you",
+            "vi": "Rất vui được gặp bạn",
+            "my": "တွေ့ရတာ ဝမ်းသာပါတယ်"
+          }
+        },
+        {
+          "id": 5026,
+          "translations": {
+            "en": "How are you?",
+            "vi": "Bạn khỏe không?",
+            "my": "နေကောင်းပါသလား?"
+          }
+        }
+      ]
+    }
+  ]
+}
+
+

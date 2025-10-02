@@ -1,0 +1,99 @@
+{
+  "id": "shopping",
+  "version": 1,
+  "category": "Shopping",
+  "subcategories": [
+    {
+      "id": 201,
+      "name": "Clothing",
+      "items": [
+        {
+          "id": 2011,
+          "translations": {
+            "en": "Shirt",
+            "vi": "Áo sơ mi",
+            "my": "အင်္ကျီ"
+          }
+        },
+        {
+          "id": 2012,
+          "translations": {
+            "en": "Pants",
+            "vi": "Quần",
+            "my": "ဘောင်းဘီ"
+          }
+        },
+        {
+          "id": 2013,
+          "translations": {
+            "en": "Shoes",
+            "vi": "Giày",
+            "my": "ဖိနပ်"
+          }
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "name": "Electronics",
+      "items": [
+        {
+          "id": 2024,
+          "translations": {
+            "en": "Phone",
+            "vi": "Điện thoại",
+            "my": "ဖုန်း"
+          }
+        },
+        {
+          "id": 2025,
+          "translations": {
+            "en": "Laptop",
+            "vi": "Máy tính xách tay",
+            "my": "လက်တော့ပ်"
+          }
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "name": "Common Phrases",
+      "items": [
+        {
+          "id": 2026,
+          "translations": {
+            "en": "How much?",
+            "vi": "Bao nhiêu?",
+            "my": "ဘယ်လောက်လဲ?"
+          }
+        },
+        {
+          "id": 2027,
+          "translations": {
+            "en": "Too expensive",
+            "vi": "Đắt quá",
+            "my": "စျေးကြီးလွန်းတယ်"
+          }
+        },
+        {
+          "id": 2028,
+          "translations": {
+            "en": "Discount",
+            "vi": "Giảm giá",
+            "my": "လျှော့စျေး"
+          }
+        },
+        {
+          "id": 2029,
+          "translations": {
+            "en": "Can I try it on?",
+            "vi": "Tôi có thể thử được không?",
+            "my": "ငါကြိုးကြည့်လို့ရလား?"
+          }
+        }
+      ]
+    }
+  ]
+}
+
+

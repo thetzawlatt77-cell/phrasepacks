@@ -1,0 +1,69 @@
+{
+  "id": "emergency",
+  "version": 1,
+  "category": "Emergency",
+  "subcategories": [
+    {
+      "id": 401,
+      "name": "Medical",
+      "items": [
+        {
+          "id": 4011,
+          "translations": {
+            "en": "Hospital",
+            "vi": "Bệnh viện",
+            "my": "ဆေးရုံ"
+          }
+        },
+        {
+          "id": 4012,
+          "translations": {
+            "en": "Doctor",
+            "vi": "Bác sĩ",
+            "my": "ဆရာဝန်"
+          }
+        },
+        {
+          "id": 4013,
+          "translations": {
+            "en": "Medicine",
+            "vi": "Thuốc",
+            "my": "ဆေး"
+          }
+        }
+      ]
+    },
+    {
+      "id": 402,
+      "name": "Police",
+      "items": [
+        {
+          "id": 4014,
+          "translations": {
+            "en": "Police",
+            "vi": "Cảnh sát",
+            "my": "ရဲ"
+          }
+        },
+        {
+          "id": 4015,
+          "translations": {
+            "en": "Help me",
+            "vi": "Giúp tôi",
+            "my": "ကျွန်တော်ကို ကူညီပါ"
+          }
+        },
+        {
+          "id": 4016,
+          "translations": {
+            "en": "Danger",
+            "vi": "Nguy hiểm",
+            "my": "အန္တရာယ်"
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
